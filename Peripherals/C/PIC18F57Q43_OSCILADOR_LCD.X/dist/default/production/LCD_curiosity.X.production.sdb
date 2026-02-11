@@ -1,0 +1,234 @@
+[p GLOBOPT AUTOSTATIC IEEE_FLT IEEE_DBL LFSROK EMI_WORD ]
+[d version 1.1 ]
+[d edition pro ]
+[d chip 18F57Q43 ]
+[d frameptr 1249 ]
+"4 C:\Program Files\Microchip\xc8\v2.36\pic\sources\c99\common\fleq.c
+[v ___fleq __fleq `(b  1 e 0 0 ]
+"62 C:\Program Files\Microchip\xc8\v2.36\pic\sources\c99\common\float.c
+[v ___ftpack __ftpack `(f  1 e 4 0 ]
+"86 C:\Program Files\Microchip\xc8\v2.36\pic\sources\c99\common\ftadd.c
+[v ___ftadd __ftadd `(f  1 e 4 0 ]
+"54 C:\Program Files\Microchip\xc8\v2.36\pic\sources\c99\common\ftdiv.c
+[v ___ftdiv __ftdiv `(f  1 e 4 0 ]
+"62 C:\Program Files\Microchip\xc8\v2.36\pic\sources\c99\common\ftmul.c
+[v ___ftmul __ftmul `(f  1 e 4 0 ]
+"19 C:\Program Files\Microchip\xc8\v2.36\pic\sources\c99\common\ftsub.c
+[v ___ftsub __ftsub `(f  1 e 4 0 ]
+"10 C:\Program Files\Microchip\xc8\v2.36\pic\sources\c99\common\sprcadd.c
+[v ___fladd __fladd `(d  1 e 4 0 ]
+"245
+[v ___flsub __flsub `(d  1 e 4 0 ]
+"11 C:\Program Files\Microchip\xc8\v2.36\pic\sources\c99\common\sprcdiv.c
+[v ___fldiv __fldiv `(d  1 e 4 0 ]
+"8 C:\Program Files\Microchip\xc8\v2.36\pic\sources\c99\common\sprcmul.c
+[v ___flmul __flmul `(d  1 e 4 0 ]
+"15 C:\Program Files\Microchip\xc8\v2.36\pic\sources\c99\common\Umul32.c
+[v ___lmul __lmul `(ul  1 e 4 0 ]
+"91 C:\Program Files\Microchip\xc8\v2.36\pic\sources\c99\common\Umul64.c
+[v ___omul __omul `(uo  1 e 8 0 ]
+"9 C:\Users\Acer\MPLABXProjects\MCC_Projects\LCD_curiosity.X\LCD.c
+[v __write_nibble _write_nibble `(v  1 e 1 0 ]
+"23
+[v __send_byte _send_byte `(v  1 e 1 0 ]
+"29
+[v _lcd_write lcd_write `(v  1 e 1 0 ]
+"32
+[v _lcd_command lcd_command `(v  1 e 1 0 ]
+"36
+[v _lcd_init lcd_init `(v  1 e 1 0 ]
+"83
+[v _lcd_puts lcd_puts `(v  1 e 1 0 ]
+"89
+[v _lcd_set_cursor lcd_set_cursor `(v  1 e 1 0 ]
+"99
+[v _lcd_clear lcd_clear `(v  1 e 1 0 ]
+"107
+[v _lcd_on lcd_on `(v  1 e 1 0 ]
+"112
+[v _lcd_off lcd_off `(v  1 e 1 0 ]
+"118
+[v _lcd_enable_blink lcd_enable_blink `(v  1 e 1 0 ]
+"123
+[v _lcd_disable_blink lcd_disable_blink `(v  1 e 1 0 ]
+"129
+[v _lcd_enable_cursor lcd_enable_cursor `(v  1 e 1 0 ]
+"134
+[v _lcd_disable_cursor lcd_disable_cursor `(v  1 e 1 0 ]
+"140
+[v _lcd_scroll_left lcd_scroll_left `(v  1 e 1 0 ]
+"144
+[v _lcd_scroll_right lcd_scroll_right `(v  1 e 1 0 ]
+"8 C:\Users\Acer\MPLABXProjects\MCC_Projects\LCD_curiosity.X\main.c
+[v _Clock_Init Clock_Init `(v  1 e 1 0 ]
+"14
+[v _main main `(i  1 e 2 0 ]
+[s S147 . 1 `uc 1 NDIV 1 0 :4:0 
+`uc 1 NOSC 1 0 :3:4 
+]
+"5231 C:/Program Files/Microchip/MPLABX/v6.00/packs/Microchip/PIC18F-Q_DFP/1.13.211/xc8\pic\include\proc\pic18f57q43.h
+[s S150 . 1 `uc 1 NDIV0 1 0 :1:0 
+`uc 1 NDIV1 1 0 :1:1 
+`uc 1 NDIV2 1 0 :1:2 
+`uc 1 NDIV3 1 0 :1:3 
+`uc 1 NOSC0 1 0 :1:4 
+`uc 1 NOSC1 1 0 :1:5 
+`uc 1 NOSC2 1 0 :1:6 
+]
+[u S158 . 1 `S147 1 . 1 0 `S150 1 . 1 0 ]
+[v _OSCCON1bits OSCCON1bits `VES158  1 e 1 @173 ]
+"5449
+[v _OSCFRQ OSCFRQ `VEuc  1 e 1 @177 ]
+[s S51 . 1 `uc 1 ANSELF0 1 0 :1:0 
+`uc 1 ANSELF1 1 0 :1:1 
+`uc 1 ANSELF2 1 0 :1:2 
+`uc 1 ANSELF3 1 0 :1:3 
+`uc 1 ANSELF4 1 0 :1:4 
+`uc 1 ANSELF5 1 0 :1:5 
+`uc 1 ANSELF6 1 0 :1:6 
+`uc 1 ANSELF7 1 0 :1:7 
+]
+"41167
+[u S60 . 1 `S51 1 . 1 0 ]
+"41167
+"41167
+[v _ANSELFbits ANSELFbits `VES60  1 e 1 @1064 ]
+[s S24 . 1 `uc 1 LATF0 1 0 :1:0 
+`uc 1 LATF1 1 0 :1:1 
+`uc 1 LATF2 1 0 :1:2 
+`uc 1 LATF3 1 0 :1:3 
+`uc 1 LATF4 1 0 :1:4 
+`uc 1 LATF5 1 0 :1:5 
+`uc 1 LATF6 1 0 :1:6 
+`uc 1 LATF7 1 0 :1:7 
+]
+"47810
+[u S33 . 1 `S24 1 . 1 0 ]
+"47810
+"47810
+[v _LATFbits LATFbits `VES33  1 e 1 @1219 ]
+[s S72 . 1 `uc 1 TRISF0 1 0 :1:0 
+`uc 1 TRISF1 1 0 :1:1 
+`uc 1 TRISF2 1 0 :1:2 
+`uc 1 TRISF3 1 0 :1:3 
+`uc 1 TRISF4 1 0 :1:4 
+`uc 1 TRISF5 1 0 :1:5 
+`uc 1 TRISF6 1 0 :1:6 
+`uc 1 TRISF7 1 0 :1:7 
+]
+"48152
+[u S81 . 1 `S72 1 . 1 0 ]
+"48152
+"48152
+[v _TRISFbits TRISFbits `VES81  1 e 1 @1227 ]
+"6 C:\Users\Acer\MPLABXProjects\MCC_Projects\LCD_curiosity.X\LCD.c
+[v __lcd_params _lcd_params `uc  1 s 1 _lcd_params ]
+"14 C:\Users\Acer\MPLABXProjects\MCC_Projects\LCD_curiosity.X\main.c
+[v _main main `(i  1 e 2 0 ]
+{
+"66
+} 0
+"89 C:\Users\Acer\MPLABXProjects\MCC_Projects\LCD_curiosity.X\LCD.c
+[v _lcd_set_cursor lcd_set_cursor `(v  1 e 1 0 ]
+{
+[v lcd_set_cursor@row row `uc  1 a 1 wreg ]
+[v lcd_set_cursor@row row `uc  1 a 1 wreg ]
+[v lcd_set_cursor@col col `uc  1 p 1 5 ]
+[v lcd_set_cursor@row row `uc  1 a 1 8 ]
+"97
+} 0
+"144
+[v _lcd_scroll_right lcd_scroll_right `(v  1 e 1 0 ]
+{
+"147
+} 0
+"140
+[v _lcd_scroll_left lcd_scroll_left `(v  1 e 1 0 ]
+{
+"143
+} 0
+"83
+[v _lcd_puts lcd_puts `(v  1 e 1 0 ]
+{
+[v lcd_puts@str str `*.32uc  1 p 2 5 ]
+"88
+} 0
+"29
+[v _lcd_write lcd_write `(v  1 e 1 0 ]
+{
+[v lcd_write@letra letra `uc  1 a 1 wreg ]
+[v lcd_write@letra letra `uc  1 a 1 wreg ]
+[v lcd_write@letra letra `uc  1 a 1 4 ]
+"31
+} 0
+"107
+[v _lcd_on lcd_on `(v  1 e 1 0 ]
+{
+"111
+} 0
+"112
+[v _lcd_off lcd_off `(v  1 e 1 0 ]
+{
+"116
+} 0
+"36
+[v _lcd_init lcd_init `(v  1 e 1 0 ]
+{
+"81
+} 0
+"129
+[v _lcd_enable_cursor lcd_enable_cursor `(v  1 e 1 0 ]
+{
+"133
+} 0
+"118
+[v _lcd_enable_blink lcd_enable_blink `(v  1 e 1 0 ]
+{
+"122
+} 0
+"134
+[v _lcd_disable_cursor lcd_disable_cursor `(v  1 e 1 0 ]
+{
+"138
+} 0
+"123
+[v _lcd_disable_blink lcd_disable_blink `(v  1 e 1 0 ]
+{
+"127
+} 0
+"99
+[v _lcd_clear lcd_clear `(v  1 e 1 0 ]
+{
+"102
+} 0
+"32
+[v _lcd_command lcd_command `(v  1 e 1 0 ]
+{
+[v lcd_command@cmd cmd `uc  1 a 1 wreg ]
+[v lcd_command@cmd cmd `uc  1 a 1 wreg ]
+[v lcd_command@cmd cmd `uc  1 a 1 4 ]
+"34
+} 0
+"23
+[v __send_byte _send_byte `(v  1 e 1 0 ]
+{
+[v __send_byte@value value `uc  1 a 1 wreg ]
+[v __send_byte@value value `uc  1 a 1 wreg ]
+[v __send_byte@mode mode `uc  1 p 1 2 ]
+[v __send_byte@value value `uc  1 a 1 3 ]
+"27
+} 0
+"9
+[v __write_nibble _write_nibble `(v  1 e 1 0 ]
+{
+[v __write_nibble@nibble nibble `uc  1 a 1 wreg ]
+[v __write_nibble@nibble nibble `uc  1 a 1 wreg ]
+"11
+[v __write_nibble@nibble nibble `uc  1 a 1 1 ]
+"22
+} 0
+"8 C:\Users\Acer\MPLABXProjects\MCC_Projects\LCD_curiosity.X\main.c
+[v _Clock_Init Clock_Init `(v  1 e 1 0 ]
+{
+"12
+} 0

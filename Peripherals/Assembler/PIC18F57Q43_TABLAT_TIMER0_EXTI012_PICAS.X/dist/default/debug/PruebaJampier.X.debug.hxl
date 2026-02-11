@@ -1,0 +1,68 @@
+### HEXMate logfile and output summary ###
+
+### Command-line arguments ###
+ C:\Users\USER\AppData\Local\Temp\xcAs84o.\driver_tmp_3.o
+ -Odist/default/debug\PruebaJampier.X.debug.hex
+ -logfile=dist/default/debug\PruebaJampier.X.debug.hxl
+ -addressing=1
+ -break=300000
+
+### Memory Usage ###
+ Input file ranges:
+  0h - 1h		(C:\Users\USER\AppData\Local\Temp\xcAs84o.\driver_tmp_3.o)
+  8h - 9h		(C:\Users\USER\AppData\Local\Temp\xcAs84o.\driver_tmp_3.o)
+  30h - 31h		(C:\Users\USER\AppData\Local\Temp\xcAs84o.\driver_tmp_3.o)
+  50h - 51h		(C:\Users\USER\AppData\Local\Temp\xcAs84o.\driver_tmp_3.o)
+  1000h - 1003h		(C:\Users\USER\AppData\Local\Temp\xcAs84o.\driver_tmp_3.o)
+  1100h - 1103h		(C:\Users\USER\AppData\Local\Temp\xcAs84o.\driver_tmp_3.o)
+  1200h - 1203h		(C:\Users\USER\AppData\Local\Temp\xcAs84o.\driver_tmp_3.o)
+  1300h - 13DFh		(C:\Users\USER\AppData\Local\Temp\xcAs84o.\driver_tmp_3.o)
+  300000h - 300007h		(C:\Users\USER\AppData\Local\Temp\xcAs84o.\driver_tmp_3.o)
+  300009h - 300009h		(C:\Users\USER\AppData\Local\Temp\xcAs84o.\driver_tmp_3.o)
+ Unused ranges:
+  2h - 7h
+  Ah - 2Fh
+  32h - 4Fh
+  52h - FFFh
+  1004h - 10FFh
+  1104h - 11FFh
+  1204h - 12FFh
+  13E0h - 2FFFFFh
+  300008h - 300008h
+
+### Hex Memory Map ###
+ Legend:
+  -- = Unused memory
+  H1 = Input file             (C:\Users\USER\AppData\Local\Temp\xcAs84o.\driver_tmp_3.o)
+----------------------------------------------------------
+         | 00 01 02 03 04 05 06 07 08 09 0A 0B 0C 0D 0E 0F
+----------------------------------------------------------
+00000000 | H1 H1 -- -- -- -- -- -- H1 H1 -- -- -- -- -- --
+----------------------------------------------------------
+00000030 | H1 H1 -- -- -- -- -- -- -- -- -- -- -- -- -- --
+----------------------------------------------------------
+00000050 | H1 H1 -- -- -- -- -- -- -- -- -- -- -- -- -- --
+----------------------------------------------------------
+00001000 | H1 H1 H1 H1 -- -- -- -- -- -- -- -- -- -- -- --
+----------------------------------------------------------
+00001100 | H1 H1 H1 H1 -- -- -- -- -- -- -- -- -- -- -- --
+----------------------------------------------------------
+00001200 | H1 H1 H1 H1 -- -- -- -- -- -- -- -- -- -- -- --
+----------------------------------------------------------
+00001300 | H1 H1 H1 H1 H1 H1 H1 H1 H1 H1 H1 H1 H1 H1 H1 H1
+00001310 | H1 H1 H1 H1 H1 H1 H1 H1 H1 H1 H1 H1 H1 H1 H1 H1
+00001320 | H1 H1 H1 H1 H1 H1 H1 H1 H1 H1 H1 H1 H1 H1 H1 H1
+00001330 | H1 H1 H1 H1 H1 H1 H1 H1 H1 H1 H1 H1 H1 H1 H1 H1
+00001340 | H1 H1 H1 H1 H1 H1 H1 H1 H1 H1 H1 H1 H1 H1 H1 H1
+00001350 | H1 H1 H1 H1 H1 H1 H1 H1 H1 H1 H1 H1 H1 H1 H1 H1
+00001360 | H1 H1 H1 H1 H1 H1 H1 H1 H1 H1 H1 H1 H1 H1 H1 H1
+00001370 | H1 H1 H1 H1 H1 H1 H1 H1 H1 H1 H1 H1 H1 H1 H1 H1
+00001380 | H1 H1 H1 H1 H1 H1 H1 H1 H1 H1 H1 H1 H1 H1 H1 H1
+00001390 | H1 H1 H1 H1 H1 H1 H1 H1 H1 H1 H1 H1 H1 H1 H1 H1
+000013A0 | H1 H1 H1 H1 H1 H1 H1 H1 H1 H1 H1 H1 H1 H1 H1 H1
+000013B0 | H1 H1 H1 H1 H1 H1 H1 H1 H1 H1 H1 H1 H1 H1 H1 H1
+000013C0 | H1 H1 H1 H1 H1 H1 H1 H1 H1 H1 H1 H1 H1 H1 H1 H1
+000013D0 | H1 H1 H1 H1 H1 H1 H1 H1 H1 H1 H1 H1 H1 H1 H1 H1
+----------------------------------------------------------
+00300000 | H1 H1 H1 H1 H1 H1 H1 H1 -- H1 -- -- -- -- -- --
+00300010 | --
